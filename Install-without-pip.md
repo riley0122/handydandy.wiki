@@ -9,6 +9,8 @@ copy and paste the following script on top of your code
 (top right of the script box is a copy button)
 ```python
 class handydandy:
+#https://github.com/lucasammer/handydandy
+#pip install handydandy
   def quit(reason):
     print("exited exit reason: ", reason)
     exit(reason)
