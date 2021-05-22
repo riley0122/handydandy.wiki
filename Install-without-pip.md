@@ -1,4 +1,11 @@
-to install  without pip copy and paste the following script on top of your code
+## install
+open main.py and copy everything to a file in the directory you want to use it in named handydandy.py then on top of **your** main.py you enter 
+```python
+import handydandy
+```
+and done
+### backup 
+copy and paste the following script on top of your code
 (top right of the script box is a copy button)
 ```python
 class handydandy:
